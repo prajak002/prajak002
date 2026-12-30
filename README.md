@@ -1,7 +1,7 @@
 <h1 align="center">Prajak Sen</h1>
 
 <p align="center">
-  <b>AI engineer and PhD student at BITS Pilani.</b><br/>
+  <b>AI researcher.</b><br/>
   I build and test models that have to be right about the physical world: 3D reconstruction, world models and embodied agents.
 </p>
 
