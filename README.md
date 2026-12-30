@@ -52,6 +52,6 @@ Python, PyTorch, C++, TypeScript, Go · MuJoCo, three.js · Docker, Kubernetes, 
 
 ### How I work
 
-I write down what I expect before I run the experiment, report the result even when it is negative, and keep the code that produced it.
+I can think and build without AI.
 
 <p align="center"><sub>Kolkata, India · open to research and engineering collaborations</sub></p>
